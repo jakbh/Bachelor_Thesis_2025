@@ -1,4 +1,4 @@
-# Robust Paths on the Chicago Bus Network (BachelorThesis_2025)
+# The $\Gamma$ approach for the robust shortest path problem (BachelorThesis_2025 by Julian Vignisson)
 
 This repo studies robust shortest paths on a directed bus network of Chicago. It compares two methods to comparte robust shortest paths:
 - A graph-based N+1 evaluation (Bertsimas–Sim) using A* or Dijkstra
